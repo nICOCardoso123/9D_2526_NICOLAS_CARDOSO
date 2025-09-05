@@ -1,0 +1,10 @@
+#9D- NICOLAS CARDOSO MARTINEZ
+#05/09/25
+
+age = 14
+name "Nicolas Cardoso"
+first_and_lastname = "Cardoso martinez"
+counter = 0
+print (counter + 1)
+greating = "hi"
+print(greating,name)
